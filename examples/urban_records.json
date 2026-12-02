@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "id": "a",
+      "source": "synthetic-transit",
+      "locator": "row 1",
+      "text": "Route A serves stops B and C."
+    },
+    {
+      "id": "b",
+      "source": "synthetic-transit",
+      "locator": "row 2",
+      "text": "Stop C connects to Route D."
+    }
+  ],
+  "links": [
+    [
+      "a",
+      "b"
+    ]
+  ]
+}

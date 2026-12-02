@@ -25,3 +25,6 @@ No proprietary engine code or model weights are included. Public visibility does
 
 ## v0.2 development branch
 A bounded tool agent and optional Falcon adapter are available in this branch. See [agent instructions](docs/AGENT_V02.md). Live model results are not yet measured. The mock benchmark is not an LLM accuracy test.
+
+## v0.3 urban milestone
+See [Urban integration](docs/URBAN_V03.md) for native GTFS lookup, BM25 + documented graph retrieval, reproducibility, model and engine gates. No official challenge data or live-model results yet.
