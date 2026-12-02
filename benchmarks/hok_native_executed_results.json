@@ -1,0 +1,55 @@
+{
+  "scope": "Actual execution of three original HOK source modules with their Git blob SHA-1 hashes matched. A minimal namespace package was used rather than full upstream package installation; the exact SANAD ONE HOK qualification script and verifier executed. No mock solver or mocked numerical outputs.",
+  "source_repository": "https://github.com/majdishokri/HOK",
+  "source_blobs": {
+    "hok/spaces/hilbert_ball.py": "1cec6a228eef33a7e8d826b296a2232c3d39aecf",
+    "hok/applications/cyclic_intervals.py": "ec35399c74ac7483bf74b1a19b4c20796243aa68",
+    "hok/proximity/coupled_best_proximity.py": "857d6ccac1d69e74e4f59441fca808d6c39ef408"
+  },
+  "runner_blob": "014a5b73301406ba54896a6affe78bfca7d710f0",
+  "rows": [
+    {
+      "kappa": 0,
+      "cycles": 1,
+      "converged": true,
+      "reported_residual": 2.220446049250313e-16,
+      "analytic_residual": 0,
+      "endpoint_error": 1.1102230246251565e-16,
+      "transverse_error": 0
+    },
+    {
+      "kappa": 0.5,
+      "cycles": 17,
+      "converged": true,
+      "reported_residual": 7.857980932612918e-11,
+      "analytic_residual": 7.857980932612918e-11,
+      "endpoint_error": 5.2386539550752786e-11,
+      "transverse_error": 0
+    },
+    {
+      "kappa": 0.9,
+      "cycles": 112,
+      "converged": true,
+      "reported_residual": 9.623057906082977e-11,
+      "analytic_residual": 9.623057906082977e-11,
+      "endpoint_error": 5.0647708249584866e-11,
+      "transverse_error": 0
+    }
+  ],
+  "checks": {
+    "passed": 3,
+    "total": 3,
+    "all_passed": true,
+    "caps": {
+      "reported_residual": 1e-10,
+      "analytic_residual": 2e-10,
+      "endpoint_error": 2e-10,
+      "transverse_error": 1e-12
+    }
+  },
+  "limitations": [
+    "Analytic example, not general HOK theorem verification or urban optimization",
+    "Not full checkout/CLI verification",
+    "No MFR, RC3 or Falcon execution in this run"
+  ]
+}
