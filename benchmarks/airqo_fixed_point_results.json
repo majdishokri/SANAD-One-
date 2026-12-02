@@ -1,0 +1,144 @@
+{
+  "scope": "Exploratory retrospective PM2.5 estimation; previously reported outer holdout reused; not independent confirmation or future forecasting",
+  "source_rows": 8071,
+  "train_rows": 6244,
+  "holdout_rows": 1827,
+  "holdout_start": "2023-11-04",
+  "holdout_end": "2024-02-26",
+  "inner_cut": "2023-07-31",
+  "inner_train": 4449,
+  "inner_validation": 1795,
+  "selection_metric": "inner validation RMSE",
+  "inner_trials": [
+    {
+      "delta": 10,
+      "n": 1795,
+      "rmse": 31.034122711205217,
+      "mae": 13.392676549619782,
+      "bias": 0.23056913629631717,
+      "converged": true
+    },
+    {
+      "delta": 20,
+      "n": 1795,
+      "rmse": 32.60701720759182,
+      "mae": 15.831721892729044,
+      "bias": 4.151339125955739,
+      "converged": true
+    },
+    {
+      "delta": 40,
+      "n": 1795,
+      "rmse": 35.00917481875178,
+      "mae": 18.3099295382338,
+      "bias": 7.2541866883076445,
+      "converged": true
+    },
+    {
+      "delta": 80,
+      "n": 1795,
+      "rmse": 35.94462882224145,
+      "mae": 19.10882797649964,
+      "bias": 8.188727928467154,
+      "converged": true
+    }
+  ],
+  "selected_delta": 10,
+  "ridge_penalty": 10,
+  "features": [
+    "site_latitude",
+    "site_longitude",
+    "hour",
+    "sulphurdioxide_so2_column_number_density",
+    "carbonmonoxide_co_column_number_density",
+    "nitrogendioxide_tropospheric_no2_column_number_density",
+    "formaldehyde_tropospheric_hcho_column_number_density",
+    "uvaerosolindex_absorbing_aerosol_index",
+    "ozone_o3_column_number_density",
+    "uvaerosollayerheight_aerosol_optical_depth",
+    "cloud_cloud_fraction"
+  ],
+  "models": {
+    "ridge": {
+      "n": 1827,
+      "rmse": 32.45857020844249,
+      "mae": 17.88034207984798,
+      "bias": 1.6794226415861402
+    },
+    "huber_irls": {
+      "n": 1827,
+      "rmse": 33.53991658649245,
+      "mae": 15.84691788614824,
+      "bias": -6.937901398370528
+    }
+  },
+  "convergence": {
+    "iterations": 21,
+    "max_coefficient_step": 7.442020732995047e-8,
+    "converged": true
+  },
+  "per_city": {
+    "Bujumbura": {
+      "ridge": {
+        "n": 123,
+        "rmse": 21.460494934213493,
+        "mae": 15.18273056409344,
+        "bias": 2.232957445923873
+      },
+      "huber_irls": {
+        "n": 123,
+        "rmse": 24.161946885915313,
+        "mae": 14.56625304463609,
+        "bias": -10.683812314001717
+      }
+    },
+    "Kampala": {
+      "ridge": {
+        "n": 880,
+        "rmse": 18.683848616848444,
+        "mae": 14.169795215515693,
+        "bias": 0.9710612689748271
+      },
+      "huber_irls": {
+        "n": 880,
+        "rmse": 19.556083802526654,
+        "mae": 13.56105239924911,
+        "bias": -4.903523810008817
+      }
+    },
+    "Lagos": {
+      "ridge": {
+        "n": 484,
+        "rmse": 55.78447027231313,
+        "mae": 30.23043119549677,
+        "bias": -2.904567425341659
+      },
+      "huber_irls": {
+        "n": 484,
+        "rmse": 57.90005625769758,
+        "mae": 26.782546480803106,
+        "bias": -16.947194110015616
+      }
+    },
+    "Nairobi": {
+      "ridge": {
+        "n": 340,
+        "rmse": 12.700739708043866,
+        "mae": 10.879295977130948,
+        "bias": 9.838023874990473
+      },
+      "huber_irls": {
+        "n": 340,
+        "rmse": 8.456687748624072,
+        "mae": 6.659386016043072,
+        "bias": 3.400311652513464
+      }
+    }
+  },
+  "source": {
+    "repository": "Murasajo/Airqo-African-AirQuality-Challenge",
+    "path": "Train (1).csv",
+    "blob_sha1": "9365f5dc418d0c7ac68be496f4312380d275c08a",
+    "identity": "consistent connector blob metadata, no independent byte hash"
+  }
+}
