@@ -1,0 +1,40 @@
+{
+  "scope": "Original private AgentGuard finite feasibility coordinator plus public SANAD ONE adapter; local Node.js v22.16.0 actual execution",
+  "verified_blobs": {
+    "original_agentguard_solver": "8c1bbe56690f4f40620c6f69c82f396d55ef19d2",
+    "router": "896b830ecaeb8526c9977be498eaabe8aaebb4b8",
+    "v08_workflow": "2382ddcae69ea116168871a5d1818dc3137363ec"
+  },
+  "original_solver_sha256": "efd7c0509c3520b167056a376cbf92d7cc85c345f44ecf9cd402e19ea27dcf14",
+  "fixture_adapter_tests": {
+    "passed": 11,
+    "failed": 0,
+    "scope": "original solver; controlled workflow double; local test runner duration 168.332656 ms, not performance benchmark"
+  },
+  "real_subset_integration": {
+    "passed": 6,
+    "failed": 0,
+    "rows": 32,
+    "cities": 4,
+    "selection": "first 8 December 2023 source rows per city in original file order; original locators retained",
+    "source_blob_metadata": "9365f5dc418d0c7ac68be496f4312380d275c08a",
+    "cases": [
+      "verified single-pass",
+      "verified retry",
+      "transient source corruption repaired",
+      "persistent source corruption rejected, no published output",
+      "unauthorized cities rejected",
+      "insufficient pass budget rejected"
+    ],
+    "duration_ms": 158.891526,
+    "scope": "source tuples fetched using connector, transferred to local test; not whole CSV ingestion; source metadata consistent but no independent raw CSV byte hash"
+  },
+  "total_passed": 17,
+  "total_failed": 0,
+  "limitations": [
+    "Published tests require local private solver and CSV; local test harness used the extracted 32-row subset directly, not the published CSV-loading test entrypoint.",
+    "No live Jira, Falcon, original MFR, RC3, ANT or HOK invocation in this integration.",
+    "The private feasibility module is original. Urban-specific publication verification uses the v0.8 verifier, not the Jira-only predicate engine. The local adapter is not shared reservation or transaction authority.",
+    "No private source or raw data committed."
+  ]
+}
