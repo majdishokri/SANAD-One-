@@ -1,0 +1,16 @@
+{
+  "scope": "adapter unit tests, mock subprocess and synthetic output validation only",
+  "python": "3.13.5",
+  "command": "python -m unittest discover -s tests -p test_native_runner.py -v",
+  "passed": 14,
+  "failed": 0,
+  "elapsed_seconds": 0.004,
+  "tested_blobs": {
+    "sanad_one/native_runner.py": "014a5b73301406ba54896a6affe78bfca7d710f0",
+    "tests/test_native_runner.py": "78b9a5f8e7d301288fe252e530c83a40081cee42"
+  },
+  "native_hok": "NOT EXECUTED",
+  "native_mfr": "NOT EXECUTED",
+  "native_rc3": "NOT EXECUTED",
+  "hardware_action": false
+}
