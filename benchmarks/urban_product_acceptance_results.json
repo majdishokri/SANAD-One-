@@ -1,0 +1,274 @@
+{
+  "scope": "Deterministic structured urban evidence workflow on real mirrored AirQo labels; retrospective observed sample summaries; not natural-language agent or model accuracy",
+  "rows": 8071,
+  "source": "9365f5dc418d0c7ac68be496f4312380d275c08a",
+  "cases": [
+    {
+      "query": {
+        "city": "Kampala",
+        "month": "2023-11"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 236,
+        "mean": 17.364966949152556,
+        "max": 105.74500000000006
+      },
+      "evidence_count": 236
+    },
+    {
+      "query": {
+        "city": "Kampala",
+        "month": "2023-12"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 187,
+        "mean": 29.903453208556154,
+        "max": 121.03740000000022
+      },
+      "evidence_count": 187
+    },
+    {
+      "query": {
+        "city": "Kampala",
+        "month": "2024-01"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 157,
+        "mean": 41.06814554140127,
+        "max": 113.32469999999968
+      },
+      "evidence_count": 157
+    },
+    {
+      "query": {
+        "city": "Kampala",
+        "month": "2024-02"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 349,
+        "mean": 34.64009455587395,
+        "max": 137.02339999999955
+      },
+      "evidence_count": 349
+    },
+    {
+      "query": {
+        "city": "Lagos",
+        "month": "2023-11"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 167,
+        "mean": 45.233645859735894,
+        "max": 419.4811904761905
+      },
+      "evidence_count": 167
+    },
+    {
+      "query": {
+        "city": "Lagos",
+        "month": "2023-12"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 208,
+        "mean": 59.327691041636186,
+        "max": 403.49
+      },
+      "evidence_count": 208
+    },
+    {
+      "query": {
+        "city": "Lagos",
+        "month": "2024-01"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 143,
+        "mean": 65.61732468598868,
+        "max": 249.44369565217391
+      },
+      "evidence_count": 143
+    },
+    {
+      "query": {
+        "city": "Lagos",
+        "month": "2024-02"
+      },
+      "status": "abstained",
+      "passed": true
+    },
+    {
+      "query": {
+        "city": "Nairobi",
+        "month": "2023-11"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 147,
+        "mean": 15.594589067640563,
+        "max": 456.1933333333334
+      },
+      "evidence_count": 147
+    },
+    {
+      "query": {
+        "city": "Nairobi",
+        "month": "2023-12"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 130,
+        "mean": 17.413395281205265,
+        "max": 36.144464285714285
+      },
+      "evidence_count": 130
+    },
+    {
+      "query": {
+        "city": "Nairobi",
+        "month": "2024-01"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 90,
+        "mean": 18.33330554511622,
+        "max": 61.564615384615394
+      },
+      "evidence_count": 90
+    },
+    {
+      "query": {
+        "city": "Nairobi",
+        "month": "2024-02"
+      },
+      "status": "abstained",
+      "passed": true
+    },
+    {
+      "query": {
+        "city": "Bujumbura",
+        "month": "2023-11"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 27,
+        "mean": 16.843128920786814,
+        "max": 37.67975
+      },
+      "evidence_count": 27
+    },
+    {
+      "query": {
+        "city": "Bujumbura",
+        "month": "2023-12"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 50,
+        "mean": 20.78986396575904,
+        "max": 41.5215
+      },
+      "evidence_count": 50
+    },
+    {
+      "query": {
+        "city": "Bujumbura",
+        "month": "2024-01"
+      },
+      "status": "computed",
+      "passed": true,
+      "summary": {
+        "count": 46,
+        "mean": 49.601946116474664,
+        "max": 122.5521875
+      },
+      "evidence_count": 46
+    },
+    {
+      "query": {
+        "city": "Bujumbura",
+        "month": "2024-02"
+      },
+      "status": "abstained",
+      "passed": true
+    }
+  ],
+  "case_passed": 16,
+  "computed_cases": 13,
+  "abstained_cases": 3,
+  "tamper_tests": [
+    {
+      "name": "changed_mean",
+      "passed": true
+    },
+    {
+      "name": "missing_evidence",
+      "passed": true
+    },
+    {
+      "name": "duplicate_evidence",
+      "passed": true
+    },
+    {
+      "name": "wrong_source",
+      "passed": true
+    },
+    {
+      "name": "changed_count",
+      "passed": true
+    },
+    {
+      "name": "wrong_query",
+      "passed": true
+    }
+  ],
+  "authorization_tests": [
+    {
+      "query": {
+        "city": "Kampala",
+        "month": "2023-12"
+      },
+      "passed": true
+    },
+    {
+      "query": {
+        "city": "Unknown",
+        "month": "2023-12"
+      },
+      "passed": true
+    },
+    {
+      "query": {
+        "city": "Lagos",
+        "month": "2023-99"
+      },
+      "passed": true
+    }
+  ],
+  "total_passed": 25,
+  "total_cases": 25,
+  "provenance": {
+    "repository": "Murasajo/Airqo-African-AirQuality-Challenge",
+    "file": "Train (1).csv",
+    "blob_sha1": "9365f5dc418d0c7ac68be496f4312380d275c08a",
+    "source_identity": "connector blob metadata consistent for all ranges, not independently rehashed",
+    "rows_retrieved": 8071
+  }
+}
