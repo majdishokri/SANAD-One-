@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+private_data/
+model_weights/

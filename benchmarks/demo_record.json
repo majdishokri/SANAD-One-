@@ -1,0 +1,26 @@
+{
+  "question_id": "demo-1",
+  "impacts": [
+    {
+      "node": "stop-B",
+      "path": [
+        {
+          "source": "route-A",
+          "target": "stop-B",
+          "evidence": {
+            "source_id": "synthetic-schedule",
+            "locator": "row:1",
+            "content": "Route A serves Stop B",
+            "sha256": "987dbb86f3ad4ec555b4a325c5bead067c7325ef8f758e2d600f9fb84fe710d8"
+          },
+          "documented": true
+        }
+      ]
+    }
+  ],
+  "coverage": "complete_within_input",
+  "warnings": [],
+  "tool": "reference-proof",
+  "version": "0.1.0",
+  "review_status": "unreviewed"
+}

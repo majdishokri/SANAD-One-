@@ -1,0 +1,12 @@
+{
+  "scope": "synthetic reference implementation only",
+  "seed": 42,
+  "cases": 30,
+  "python": "3.13.5",
+  "tp": 851,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1,
+  "recall": 1,
+  "p95_cpu_ms": 0.292725999997856
+}
