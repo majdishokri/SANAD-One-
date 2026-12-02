@@ -1,0 +1,19 @@
+{
+  "scope": "Local unit tests of three new files only; synthetic diagnostic intentionally constructed to favor valid graph expansion",
+  "python": "3.13 environment (exact version not recorded)",
+  "new_tests_passed": 7,
+  "new_tests_failed": 0,
+  "source_blob_sha1": {
+    "sanad_one/urban.py": "a7cbd00d42f0597eeaab24aef9ec26ce17edd5bc",
+    "tests/test_urban.py": "a9049924e339a7b31e17a6b61c8857b18df2db30",
+    "benchmarks/retrieval_eval.py": "117b3b638c8392025642da413690eb327e963f48"
+  },
+  "cases": 3,
+  "bm25_precision_at_2": 0.5,
+  "bm25_recall_at_2": 0.5,
+  "graph_precision_at_2": 1,
+  "graph_recall_at_2": 1,
+  "live_falcon": "NOT MEASURED",
+  "uae_embedding": "NOT MEASURED",
+  "official_data": "NOT MEASURED"
+}
