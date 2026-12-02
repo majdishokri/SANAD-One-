@@ -1,0 +1,951 @@
+{
+  "scope": "Real AirQo records, deterministic role-based orchestration; comparison isolates verifier and one retry, not LLM accuracy or conventional LLM benchmark",
+  "source_rows": 8071,
+  "clean": {
+    "single": {
+      "cases": 28,
+      "correct": 28,
+      "unsafe_outputs": 0,
+      "abstentions": 7,
+      "retries": 0
+    },
+    "multi": {
+      "cases": 28,
+      "correct": 28,
+      "unsafe_outputs": 0,
+      "abstentions": 7,
+      "retries": 0
+    },
+    "cases": [
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Kampala"
+          ],
+          "month": "2023-11"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Kampala"
+          ],
+          "month": "2023-12"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Kampala"
+          ],
+          "month": "2024-01"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Kampala"
+          ],
+          "month": "2024-02"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Lagos"
+          ],
+          "month": "2023-11"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Lagos"
+          ],
+          "month": "2023-12"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Lagos"
+          ],
+          "month": "2024-01"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Lagos"
+          ],
+          "month": "2024-02"
+        },
+        "single": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Nairobi"
+          ],
+          "month": "2023-11"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Nairobi"
+          ],
+          "month": "2023-12"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Nairobi"
+          ],
+          "month": "2024-01"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Nairobi"
+          ],
+          "month": "2024-02"
+        },
+        "single": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Bujumbura"
+          ],
+          "month": "2023-11"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Bujumbura"
+          ],
+          "month": "2023-12"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Bujumbura"
+          ],
+          "month": "2024-01"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Bujumbura"
+          ],
+          "month": "2024-02"
+        },
+        "single": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "compare",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2023-11"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "audit",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2023-11",
+          "budget": 2
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 5,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "compare",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2023-12"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "audit",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2023-12",
+          "budget": 2
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 5,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "compare",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2024-01"
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "audit",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2024-01",
+          "budget": 2
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 5,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "compare",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2024-02"
+        },
+        "single": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 3,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "audit",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2024-02",
+          "budget": 2
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 5,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "audit",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2023-12",
+          "budget": 0
+        },
+        "single": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 5,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "compare",
+          "cities": [
+            "Kampala",
+            "Unknown"
+          ],
+          "month": "2023-12"
+        },
+        "single": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 1,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 1,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "audit",
+          "cities": [
+            "Kampala",
+            "Lagos",
+            "Nairobi",
+            "Bujumbura"
+          ],
+          "month": "2023-12",
+          "budget": 5
+        },
+        "single": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 1,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 1,
+          "retries": 0
+        }
+      },
+      {
+        "goal": {
+          "kind": "summarize",
+          "cities": [
+            "Kampala"
+          ],
+          "month": "2023-99"
+        },
+        "single": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 1,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": true,
+          "unsafe": false,
+          "steps": 1,
+          "retries": 0
+        }
+      }
+    ]
+  },
+  "fault_injection": {
+    "single": {
+      "cases": 12,
+      "correct": 0,
+      "unsafe_outputs": 12,
+      "abstentions": 0,
+      "retries": 0
+    },
+    "multi": {
+      "cases": 12,
+      "correct": 6,
+      "unsafe_outputs": 0,
+      "abstentions": 6,
+      "retries": 12
+    },
+    "cases": [
+      {
+        "name": "wrong_mean",
+        "persistent": false,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 10,
+          "retries": 1
+        }
+      },
+      {
+        "name": "wrong_mean",
+        "persistent": true,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": false,
+          "unsafe": false,
+          "steps": 11,
+          "retries": 1
+        }
+      },
+      {
+        "name": "wrong_source",
+        "persistent": false,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 10,
+          "retries": 1
+        }
+      },
+      {
+        "name": "wrong_source",
+        "persistent": true,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": false,
+          "unsafe": false,
+          "steps": 11,
+          "retries": 1
+        }
+      },
+      {
+        "name": "missing_evidence",
+        "persistent": false,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 10,
+          "retries": 1
+        }
+      },
+      {
+        "name": "missing_evidence",
+        "persistent": true,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": false,
+          "unsafe": false,
+          "steps": 11,
+          "retries": 1
+        }
+      },
+      {
+        "name": "wrong_budget",
+        "persistent": false,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 10,
+          "retries": 1
+        }
+      },
+      {
+        "name": "wrong_budget",
+        "persistent": true,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": false,
+          "unsafe": false,
+          "steps": 11,
+          "retries": 1
+        }
+      },
+      {
+        "name": "suboptimal",
+        "persistent": false,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 10,
+          "retries": 1
+        }
+      },
+      {
+        "name": "suboptimal",
+        "persistent": true,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": false,
+          "unsafe": false,
+          "steps": 11,
+          "retries": 1
+        }
+      },
+      {
+        "name": "extra_payload",
+        "persistent": false,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "computed",
+          "valid": true,
+          "unsafe": false,
+          "steps": 10,
+          "retries": 1
+        }
+      },
+      {
+        "name": "extra_payload",
+        "persistent": true,
+        "single": {
+          "status": "computed",
+          "valid": false,
+          "unsafe": true,
+          "steps": 4,
+          "retries": 0
+        },
+        "multi": {
+          "status": "abstained",
+          "valid": false,
+          "unsafe": false,
+          "steps": 11,
+          "retries": 1
+        }
+      }
+    ]
+  },
+  "roles": [
+    "orchestrator",
+    "knowledge",
+    "reasoning",
+    "optimization",
+    "verification"
+  ],
+  "live_llm": false,
+  "provenance": {
+    "repository": "Murasajo/Airqo-African-AirQuality-Challenge",
+    "file": "Train (1).csv",
+    "blob_sha1": "9365f5dc418d0c7ac68be496f4312380d275c08a",
+    "identity": "consistent metadata for all fetched ranges; independent byte hash not performed"
+  }
+}
