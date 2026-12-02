@@ -1,0 +1,21 @@
+[
+  {
+    "kind": "compare",
+    "cities": [
+      "Kampala",
+      "Lagos"
+    ],
+    "month": "2023-12"
+  },
+  {
+    "kind": "audit",
+    "cities": [
+      "Kampala",
+      "Lagos",
+      "Nairobi",
+      "Bujumbura"
+    ],
+    "month": "2023-12",
+    "budget": 2
+  }
+]
