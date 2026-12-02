@@ -1,0 +1,14 @@
+{
+  "scope": "8 new local unit tests using synthetic assets only",
+  "command": "python -m unittest discover -s tests -v",
+  "passed": 8,
+  "failed": 0,
+  "elapsed_seconds": 0.017,
+  "source_blob_sha1": {
+    "sanad_one/competition.py": "8a4088956b631cd303dc25070896fb472eb0cb54",
+    "tests/test_competition.py": "479f323ed7b5968a1eb3e93691adbe9dca3c411e"
+  },
+  "official_assets_present": 0,
+  "official_score": "NOT MEASURED",
+  "live_inference": "NOT MEASURED"
+}

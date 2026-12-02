@@ -28,3 +28,6 @@ A bounded tool agent and optional Falcon adapter are available in this branch. S
 
 ## v0.3 urban milestone
 See [Urban integration](docs/URBAN_V03.md) for native GTFS lookup, BM25 + documented graph retrieval, reproducibility, model and engine gates. No official challenge data or live-model results yet.
+
+## v0.4 competition intake
+See [data readiness](docs/COMPETITION_V04.md). Local source manifest and file audit implemented; official assets and actual scoring remain unavailable.
