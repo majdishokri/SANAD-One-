@@ -1,12 +1,14 @@
 {
-  "scope": "Local unit tests of three new files only; synthetic diagnostic intentionally constructed to favor valid graph expansion",
-  "python": "3.13 environment (exact version not recorded)",
-  "new_tests_passed": 7,
+  "scope": "Local unit tests of new retrieval/GTFS/QA modules; QA uses a test double; synthetic diagnostic intentionally constructed to favor valid graph expansion",
+  "python": "3.13.5",
+  "new_tests_passed": 12,
   "new_tests_failed": 0,
   "source_blob_sha1": {
     "sanad_one/urban.py": "a7cbd00d42f0597eeaab24aef9ec26ce17edd5bc",
     "tests/test_urban.py": "a9049924e339a7b31e17a6b61c8857b18df2db30",
-    "benchmarks/retrieval_eval.py": "117b3b638c8392025642da413690eb327e963f48"
+    "benchmarks/retrieval_eval.py": "117b3b638c8392025642da413690eb327e963f48",
+    "sanad_one/urban_qa.py": "802e2cccae27acffa5f18a612962688e393a4f66",
+    "tests/test_urban_qa.py": "afb569cff15bd09c3c952c17b2f5bdeb4531685f"
   },
   "cases": 3,
   "bm25_precision_at_2": 0.5,

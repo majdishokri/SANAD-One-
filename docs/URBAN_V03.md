@@ -42,3 +42,10 @@ Omni-Embed model: https://huggingface.co/MBZUAI/Omni-Embed-Mini-0.9B
 
 ## Release gates
 Actual challenge assets, live Falcon, UAE embeddings, original-engine adapters, complete submission runner, GENIE.AI integration, independent real data benchmarks and deployment remain outstanding. Do not represent this branch as a competition-ready product.
+
+## One-call QA entry point
+After approving model licensing and pinning the exact Falcon commit, install requirements-falcon.txt and run:
+```sh
+python -m sanad_one.urban_qa --records examples/urban_records.json --question "Which stops does Route A serve?" --source synthetic-transit --falcon-revision YOUR_EXACT_MODEL_COMMIT --expand
+```
+Output cites original record locators and refuses references outside retrieved authorized records. This checks citation membership only; it does not prove semantic entailment or prevent all prompt injection. One model call at most per invocation, with generated tokens logged. The QA entry point has five mocked unit tests; no real model inference has been performed.
