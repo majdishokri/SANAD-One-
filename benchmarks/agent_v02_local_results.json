@@ -1,0 +1,46 @@
+{
+  "scope": "Local reproducibility check of synthetic reference implementation; not live Falcon inference or official competition results",
+  "tested_commit": "f6a8b1bf04c490e1eb78b4a099f91fcc32cc1006",
+  "python": "3.13.5",
+  "source_verification": "All 13 Python source/test/benchmark files matched GitHub blob SHA-1 hashes before final run",
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "passed": 28,
+      "failed": 0
+    },
+    {
+      "command": "python -m benchmarks.run",
+      "seed": 42,
+      "cases": 30,
+      "tp": 851,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "p95_cpu_ms": 0.20864900034212042
+    },
+    {
+      "command": "python -m benchmarks.agent_eval --mock",
+      "mode": "scripted_test_double",
+      "cases": 5,
+      "route_accuracy": 1,
+      "result_accuracy": 1,
+      "generated_tokens": 0,
+      "observed": [
+        "impact",
+        "fixed_point",
+        "optimize",
+        "sources",
+        "abstain"
+      ]
+    }
+  ],
+  "live_falcon": "NOT MEASURED",
+  "limitations": [
+    "No GPU inference performed; model adapter import/revision checks only",
+    "Mock planner is supplied correct tool labels, so its 100% score is not a model routing result",
+    "Synthetic inputs and reference algorithms, not the original proprietary HOK/MFR/ChangeProof implementations",
+    "Official challenge data and deployment not tested"
+  ]
+}
