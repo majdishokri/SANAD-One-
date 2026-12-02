@@ -1,0 +1,141 @@
+{
+  "scope": "Retrospective PM2.5 estimation on mirrored Zindi training labels; chronological holdout, not official leaderboard or future forecast",
+  "source_rows": 8071,
+  "excluded_invalid": 0,
+  "train_rows": 6244,
+  "holdout_rows": 1827,
+  "train_date_min": "2023-01-01",
+  "holdout_start": "2023-11-04",
+  "holdout_end": "2024-02-26",
+  "train_cities": [
+    "Kampala",
+    "Lagos",
+    "Nairobi"
+  ],
+  "features": [
+    "site_latitude",
+    "site_longitude",
+    "hour",
+    "sulphurdioxide_so2_column_number_density",
+    "carbonmonoxide_co_column_number_density",
+    "nitrogendioxide_tropospheric_no2_column_number_density",
+    "formaldehyde_tropospheric_hcho_column_number_density",
+    "uvaerosolindex_absorbing_aerosol_index",
+    "ozone_o3_column_number_density",
+    "uvaerosollayerheight_aerosol_optical_depth",
+    "cloud_cloud_fraction"
+  ],
+  "split": "first 80% of distinct dates train, remaining dates holdout; same timestamp never crosses split",
+  "ridge_penalty": 10,
+  "models": {
+    "global_mean": {
+      "n": 1827,
+      "rmse": 38.094264039576345,
+      "mae": 19.925412738276943,
+      "bias": -13.536474230085375
+    },
+    "city_mean": {
+      "n": 1827,
+      "rmse": 35.931052830556354,
+      "mae": 18.27753018880152,
+      "bias": -11.452012113103477
+    },
+    "ridge_satellite": {
+      "n": 1827,
+      "rmse": 32.45857020844249,
+      "mae": 17.88034207984798,
+      "bias": 1.6794226415861402
+    }
+  },
+  "per_city": {
+    "Bujumbura": {
+      "global_mean": {
+        "n": 123,
+        "rmse": 24.059354776875935,
+        "mae": 15.257887892702543,
+        "bias": -9.123659450387462
+      },
+      "city_mean": {
+        "n": 123,
+        "rmse": 24.059354776875935,
+        "mae": 15.257887892702543,
+        "bias": -9.123659450387462
+      },
+      "ridge_satellite": {
+        "n": 123,
+        "rmse": 21.460494934213493,
+        "mae": 15.18273056409344,
+        "bias": 2.232957445923873
+      }
+    },
+    "Kampala": {
+      "global_mean": {
+        "n": 880,
+        "rmse": 21.949422110827122,
+        "mae": 14.927758971160983,
+        "bias": -9.352036665869857
+      },
+      "city_mean": {
+        "n": 880,
+        "rmse": 22.09322117324096,
+        "mae": 14.985743132028857,
+        "bias": -9.684724085396052
+      },
+      "ridge_satellite": {
+        "n": 880,
+        "rmse": 18.683848616848444,
+        "mae": 14.169795215515693,
+        "bias": 0.9710612689748271
+      }
+    },
+    "Lagos": {
+      "global_mean": {
+        "n": 484,
+        "rmse": 66.20536518781572,
+        "mae": 38.36384018297107,
+        "bias": -36.010972144815135
+      },
+      "city_mean": {
+        "n": 484,
+        "rmse": 61.4788815947766,
+        "mae": 32.72622517411668,
+        "bias": -26.33045038177609
+      },
+      "ridge_satellite": {
+        "n": 484,
+        "rmse": 55.78447027231313,
+        "mae": 30.23043119549677,
+        "bias": -2.904567425341659
+      }
+    },
+    "Nairobi": {
+      "global_mean": {
+        "n": 340,
+        "rmse": 10.10030017791536,
+        "mae": 8.301418584852408,
+        "bias": 6.029924935552114
+      },
+      "city_mean": {
+        "n": 340,
+        "rmse": 9.178470411771247,
+        "mae": 7.321707363764763,
+        "bias": 4.311409299075696
+      },
+      "ridge_satellite": {
+        "n": 340,
+        "rmse": 12.700739708043866,
+        "mae": 10.879295977130948,
+        "bias": 9.838023874990473
+      }
+    }
+  },
+  "source": {
+    "repository": "Murasajo/Airqo-African-AirQuality-Challenge",
+    "path": "Train (1).csv",
+    "blob_sha1": "9365f5dc418d0c7ac68be496f4312380d275c08a",
+    "range_lines": 8072,
+    "identity": "all connector ranges returned the same blob SHA; bytes were not independently hashed",
+    "official_terms": "https://zindi.world/competitions/airqo-african-air-quality-prediction-challenge",
+    "license": "Official competition terms permit reuse under MIT; mirror origin not independently certified"
+  }
+}
