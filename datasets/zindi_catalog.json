@@ -1,0 +1,91 @@
+{
+  "checked": "2026-12-02",
+  "scope": "Independent benchmark candidates, not IEEE-UNDP eligibility; proposed metrics and adapters, not validated results. No raw data included.",
+  "datasets": [
+    {
+      "id": "airqo-pm25",
+      "title": "AirQo African Air Quality Prediction",
+      "url": "https://zindi.world/competitions/airqo-african-air-quality-prediction-challenge/data",
+      "terms": "https://zindi.world/competitions/airqo-african-air-quality-prediction-challenge",
+      "license_status": "MIT per official competition terms",
+      "mirror": "https://github.com/Murasajo/Airqo-African-AirQuality-Challenge",
+      "files": [
+        "Train (1).csv",
+        "Test (2).csv"
+      ],
+      "engines": [
+        "Predict"
+      ],
+      "metrics": [
+        "RMSE",
+        "MAE"
+      ],
+      "status": "mirror identified; content not downloaded or hash-verified"
+    },
+    {
+      "id": "faulty-air-sensor",
+      "title": "Faulty Air Quality Sensor",
+      "url": "https://zindi.world/competitions/umojahack-africa-2022-beginner-challenge/data",
+      "terms": "https://zindi.world/competitions/umojahack-africa-2022-beginner-challenge",
+      "license_status": "restricted: Zindi and host property",
+      "engines": [
+        "RC3",
+        "SANAD-21"
+      ],
+      "metrics": [
+        "recall",
+        "false positive rate",
+        "precision"
+      ],
+      "status": "link only; obtain authorized access"
+    },
+    {
+      "id": "green-telecom",
+      "title": "Smart Energy Supply Scheduling for Green Telecom",
+      "url": "https://zindi.world/competitions/smart-energy-supply-scheduling-for-green-telecom/data",
+      "terms": "https://zindi.world/competitions/smart-energy-supply-scheduling-for-green-telecom",
+      "license_status": "redistribution clearance not verified",
+      "engines": [
+        "MFR",
+        "HOK"
+      ],
+      "metrics": [
+        "cost",
+        "constraint violations"
+      ],
+      "status": "link only; obtain authorized access"
+    },
+    {
+      "id": "5g-energy",
+      "title": "AI/ML for 5G-Energy Consumption Modelling",
+      "url": "https://zindi.world/competitions/aiml-for-5g-energy-consumption-modelling/data",
+      "terms": "https://zindi.world/competitions/aiml-for-5g-energy-consumption-modelling",
+      "license_status": "restricted: Zindi and host property",
+      "engines": [
+        "ANT",
+        "Predict"
+      ],
+      "metrics": [
+        "RMSE",
+        "MAE"
+      ],
+      "status": "link only; obtain authorized access"
+    },
+    {
+      "id": "beam-traffic",
+      "title": "Spatio-Temporal Beam-Level Traffic Forecasting",
+      "url": "https://zindi.world/competitions/spatio-temporal-beam-level-traffic-forecasting-challenge/data",
+      "terms": "https://zindi.world/competitions/spatio-temporal-beam-level-traffic-forecasting-challenge",
+      "license_status": "redistribution clearance not verified",
+      "engines": [
+        "ANT",
+        "RC3"
+      ],
+      "metrics": [
+        "MAE",
+        "RMSE"
+      ],
+      "status": "link only; obtain authorized access"
+    }
+  ]
+}
