@@ -1,0 +1,4 @@
+# Optional model runtime; resolve and record exact versions for each experiment.
+# Consult Falcon model license before use; no weights are bundled.
+torch>=2.5
+transformers>=4.57,<5
