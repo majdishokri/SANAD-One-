@@ -1,0 +1,21 @@
+const assert=require('node:assert/strict');
+const {test}=require('node:test');
+const {loadCoordinator,routeAndRun}=require('../sanad_one/agentguard_router.cjs');
+const path=process.env.SANAD_AGENTGUARD_SOLVER;
+if(!path)throw Error('Set SANAD_AGENTGUARD_SOLVER to the approved original module');
+const rows=[{city:'A',y:4},{city:'A',y:8},{city:'B',y:2}];
+const goals=[{city:'A'},{city:'B'}],allowedCities=new Set(['A','B']);
+// Test double exercises adapter boundaries, not live AirQo or the v0.8 workflow.
+const workflow={plan:(g,a)=>g&&a.has(g.city)?{city:g.city}:null,run:(r,g,a,s,{mode})=>({report:{city:g.city,total:r.filter(x=>x.city===g.city).reduce((n,x)=>n+x.y,0)}}),verify:(x,r,p)=>x.city===p.city&&x.total===r.filter(v=>v.city===p.city).reduce((n,v)=>n+v.y,0)};
+const base={rows,goals,allowedCities,source:'fixture',workflow,policy:{maxPasses:4,requireRetry:false}};
+test('original coordinator: least-cost routes, gated publication',async()=>{const solve=await loadCoordinator(path,true),r=routeAndRun({...base,solve});assert.equal(r.decision,'ACCEPT');assert.equal(r.reservedPasses,2);assert.deepEqual(r.routing.map(x=>x.mode),['single','single']);assert.deepEqual(r.published.map(x=>x.total),[12,2]);});
+test('original coordinator: retry policy selects retry route',async()=>{const solve=await loadCoordinator(path,true),r=routeAndRun({...base,solve,policy:{maxPasses:4,requireRetry:true}});assert.equal(r.decision,'ACCEPT');assert.equal(r.reservedPasses,4);assert.deepEqual(r.routing.map(x=>x.mode),['multi','multi']);});
+test('budget rejected before execution',async()=>{const solve=await loadCoordinator(path,true),r=routeAndRun({...base,solve,policy:{maxPasses:3,requireRetry:true},workflow:{...workflow,run:()=>{throw Error('must not run')}}});assert.equal(r.reasonCode,'PASS_BUDGET_INSUFFICIENT');assert.deepEqual(r.published,[]);});
+test('unauthorized goal rejected',async()=>{const solve=await loadCoordinator(path,true),r=routeAndRun({...base,solve,goals:[{city:'C'}]});assert.equal(r.decision,'REJECT');assert.deepEqual(r.published,[]);});
+test('model cannot add a tool or policy field',async()=>{const solve=await loadCoordinator(path,true),r=routeAndRun({...base,solve,goals:[{city:'A',tool:'unchecked'}]});assert.equal(r.decision,'REJECT');});
+test('corrupt second result suppresses entire batch',async()=>{const solve=await loadCoordinator(path,true),r=routeAndRun({...base,solve,workflow:{...workflow,run:(...args)=>args[1].city==='B'?{report:{city:'B',total:999}}:workflow.run(...args)}});assert.equal(r.reasonCode,'EVIDENCE_NOT_VERIFIED');assert.deepEqual(r.published,[]);});
+test('coordinator cannot select denied route',()=>{const r=routeAndRun({...base,solve:()=>({decision:'ALLOW',selectedOptionIds:['0:unchecked','1:once'],cost:1})});assert.equal(r.reasonCode,'INVALID_COORDINATOR_OUTPUT');});
+test('bad coordinator cost',()=>{const r=routeAndRun({...base,solve:()=>({decision:'ALLOW',selectedOptionIds:['0:once','1:once'],cost:0})});assert.equal(r.reasonCode,'INVALID_COORDINATOR_COST');});
+test('operator approval required',async()=>{await assert.rejects(loadCoordinator(path,false),/approval/);});
+test('source hash enforced',async()=>{await assert.rejects(loadCoordinator(__filename,true),/digest mismatch/);});
+test('native unknown policy returns review',async()=>{const solve=await loadCoordinator(path,true);assert.equal(solve({choices:[{agentId:'a',options:[{id:'a1',cost:1,policyDecision:'REVIEW'}]}],exclusions:[],coverageComplete:true,optionsComplete:true}).decision,'REVIEW');});
