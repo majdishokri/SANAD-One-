@@ -22,3 +22,6 @@ The foundation implements documented graph traversal, evidence hashes, access sc
 - Integrated agent: same generator and budgets across ablations; cite source locations and independently check calculations.
 
 No proprietary engine code or model weights are included. Public visibility does not itself establish an open-source license. Competition rights and model licenses remain subject to review. Historical engine metrics are domain-specific, not product performance.
+
+## v0.2 development branch
+A bounded tool agent and optional Falcon adapter are available in this branch. See [agent instructions](docs/AGENT_V02.md). Live model results are not yet measured. The mock benchmark is not an LLM accuracy test.
